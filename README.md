@@ -1,11 +1,9 @@
-# 🧩 BackEndCheckers
+# BackEndCheckers
 
 Este projeto é o **backend** do sistema **Checkers**, desenvolvido em **Laravel 10** e **PostgreSQL**.  
-Atualmente, o projeto está configurado com o ambiente funcional de **banco de dados**, **migrações** e **autenticação base** (pronto para receber a lógica do jogo de damas e o frontend futuramente).
-
 ---
 
-## 🚀 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - PHP 8.2+
 - Laravel 10
